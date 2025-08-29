@@ -1,0 +1,15 @@
+# Build artifacts
+/dist-newstyle/
+/*.exe
+/*.o
+/*.hi
+*.hi
+*.o
+
+# Cabal and stack files you don’t want to track
+/*.cabal-sandbox
+/.stack-work/
+
+# OS files
+.DS_Store
+Thumbs.db
